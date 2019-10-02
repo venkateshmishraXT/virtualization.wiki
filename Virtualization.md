@@ -45,6 +45,6 @@ What is virtualization and how it can help to improve development?
 
 In this session facilitator Venkatesh Mishra will help you with:
 
-Broad understanding of Virtualization & different popular techniques?
-How Virtualization works and when we can start using it?
-How it can solve our day to day development problems?
+* Broad understanding of Virtualization & different popular techniques?
+* How Virtualization works and when we can start using it?
+* How it can solve our day to day development problems?
